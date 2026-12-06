@@ -1,4 +1,4 @@
-# Hey, I'm S. R. Daniel! 👋
+# Hey, I'm Swaban Rahman Daniel! 👋
 
 ### Frontend Developer | CSE Student | Problem Solver
 
@@ -16,16 +16,7 @@ I'm a Computer Science student passionate about building interactive web applica
 ---
 
 ## 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://instagram.com/swaban_rahman_daniel">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:srd33842@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <!-- Add your LinkedIn and Facebook links here -->
-</p>
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)] [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/swaban_rahman_daniel) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)] [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srd33842@gmail.com) 
 
 ---
 
