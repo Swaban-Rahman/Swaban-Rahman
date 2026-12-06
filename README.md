@@ -57,20 +57,41 @@ I'm a Computer Science student passionate about building interactive web applica
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=S-R-Daniel-324&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=S-R-Daniel-324&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/S-R-Daniel-324">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=S-R-Daniel-324&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Daniel's GitHub Stats"/>
+  </a>
+  <a href="https://github.com/S-R-Daniel-324">
+    <img height="180em" src="https://streak-stats.demolab.com?user=S-R-Daniel-324&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  </a>
 </p>
 
 <p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-R-Daniel-324&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/S-R-Daniel-324">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-R-Daniel-324&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  </a>
 </p>
 
 ---
 
-## 👀 Profile Visitors
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=S-R-Daniel-324&icon=0&color=6" />
+  <a href="https://github.com/S-R-Daniel-324">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=S-R-Daniel-324&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity"/>
+  </a>
+</p>
+
+---
+
+## 👀 GitHub Profile
+
+<p align="center">
+  <a href="https://github.com/S-R-Daniel-324">
+    <img src="https://img.shields.io/github/followers/S-R-Daniel-324?label=Followers&style=social" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/S-R-Daniel-324?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-blue?style=flat" alt="Explore Repositories"/>
+  </a>
 </p>
 
 ---
