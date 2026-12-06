@@ -1,18 +1,70 @@
-# 💫 About Me:
-🔭 I'm currently working on — building production-ready web interfaces as a Frontend Developer at CodeAlpha, and developing my personal portfolio with React.js<br><br>👯 I'm looking to collaborate on — open-source frontend projects, React.js applications, and algorithm/competitive programming tools<br><br>🤝 I'm looking for help with — advancing my backend skills with Node.js and exploring full-stack development patterns<br><br>🌱 I'm currently learning — Node.js, Python, and deepening my understanding of system design and software architecture<br><br>💬 Ask me about — React.js, frontend development, competitive programming (200+ problems solved), C/C++, or technical product management<br><br>⚡ Fun fact — I've led cross-functional teams as a Technical Product Manager while still being a university student, and I use algorithm visualizers I built myself to teach peers in my department<br><br><br><br><br><br><br><br>
+# Hey, I'm S. R. Daniel! 👋
 
+### Frontend Developer | CSE Student | Problem Solver
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)] [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/swaban_rahman_daniel) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)] [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srd33842@gmail.com) 
+I'm a Computer Science student passionate about building interactive web applications, solving real-world problems, and exploring new technologies. I enjoy turning ideas into practical digital solutions and continuously improving my software development skills.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=S-R-Daniel-324&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=S-R-Daniel-324&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=S-R-Daniel-324&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🔭 **Currently Working On:** Building modern web interfaces and developing my personal portfolio with React.js.
+- 💼 **Experience:** Frontend Development Intern at CodeAlpha.
+- 🌱 **Currently Learning:** Node.js, Python, TypeScript, and Software Architecture.
+- 👯 **Looking to Collaborate On:** Open-source projects, React applications, and developer tools.
+- 🤝 **Interested In:** Full-stack development, system design, and scalable applications.
+- 💬 **Ask Me About:** React.js, JavaScript, C/C++, Frontend Development, and Competitive Programming.
+- 🧩 **Problem Solving:** 200+ problems solved across competitive programming platforms.
+- ⚡ **Fun Fact:** I've led cross-functional teams as a Technical Product Manager and built algorithm visualizers to help my university peers understand programming concepts.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=S-R-Daniel-324&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+\<p align="left"> \<a href="[https://instagram.com/swaban_rahman_daniel](https://instagram.com/swaban_rahman_daniel)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a> \<a href="mailto\:srd33842\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \<!-- Add your LinkedIn and Facebook profile URLs here --> \</p>
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,js,ts,python](https://skillicons.dev/icons?i=c,cpp,js,ts,python)"/>
+\</p>
+
+### Frontend Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)"/>
+\</p>
+
+### Backend Development & Database
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase](https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase)"/>
+\</p>
+
+### Tools & Platforms
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,vscode,figma,postman,npm,vercel,netlify](https://skillicons.dev/icons?i=git,github,gitlab,vscode,figma,postman,npm,vercel,netlify)"/> \</p>
+
+### Cloud & Other Technologies
+
+\<p> \<img src="[https://skillicons.dev/icons?i=aws,azure,gcp,arduino,photoshop](https://skillicons.dev/icons?i=aws,azure,gcp,arduino,photoshop)"/> \</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center"> \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=S-R-Daniel-324&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=S-R-Daniel-324\&show_icons=true\&theme=tokyonight\&hide_border=true)"/> \<img width="49%" src="[https://nirzak-streak-stats.vercel.app/?user=S-R-Daniel-324&theme=tokyonight&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=S-R-Daniel-324\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+\<p align="center"> \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=S-R-Daniel-324&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=S-R-Daniel-324\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+---
+
+## 👀 Profile Visitors
+
+\<p align="center"> \<img src="[https://visitcount.itsvg.in/api?id=S-R-Daniel-324&icon=0&color=6](https://visitcount.itsvg.in/api?id=S-R-Daniel-324\&icon=0\&color=6)"/> \</p>
+
+---
+
+\<p align="center">
+\<i>"Building, learning, and solving one problem at a time."\</i>
+\</p>
