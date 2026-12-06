@@ -59,21 +59,21 @@ CSE student passionate about building interactive web applications, solving real
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=S-R-Daniel-324&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Daniel's GitHub Stats"/>
-  <img height="180em" src="https://streak-stats.demolab.com?user=S-R-Daniel-324&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Swaban-Rahman &show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Daniel's GitHub Stats"/>
+  <img height="180em" src="https://streak-stats.demolab.com?user=Swaban-Rahman &theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=S-R-Daniel-324&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swaban-Rahman&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=S-R-Daniel-324&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Swaban-Rahman&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/S-R-Daniel-324?label=Followers&style=social" alt="GitHub Followers"/>
-  <a href="https://github.com/S-R-Daniel-324?tab=repositories">
+  <img src="https://img.shields.io/github/followers/Swaban-Rahman?label=Followers&style=social" alt="GitHub Followers"/>
+  <a href="https://github.com/Swaban-Rahman?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My%20Repositories-blue?style=flat" alt="Explore Repositories"/>
   </a>
 </p>
