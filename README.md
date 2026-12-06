@@ -90,16 +90,16 @@ Dynamic portfolio builder — capstone for Web Technologies Sessional.
 
 **Technologies:** `React` `Vite` `NestJS` `MongoDB`
 
-🔗 **[Repository](https://github.com/Swaban-Rahman/REPO_NAME)**
+🔗 **[Repository](https://github.com/Swaban-Rahman/Portfolio_Maker)**
 
 ---
 
-### 🏙️ CityPulse-BD
-MERN-stack smart-city dashboard built for the NRF26 Hackathon at EWU National Robo Fest.
+###  DayTrack
+Plan Your Day. Track Your Time. Improve Your Productivity.
 
-**Technologies:** `React` `Node.js` `MongoDB`
+**Technologies:** `React` `TypeScript` `Vite` `Electron` `Node.js` `SQLite`
 
-🔗 **[Repository](https://github.com/Swaban-Rahman/REPO_NAME)**
+🔗 **[Repository](https://github.com/Swaban-Rahman/DayTrack)**
 
 ---
 
@@ -108,17 +108,24 @@ Off-grid disaster telemetry system with LoRa mesh networking and GPS.
 
 **Technologies:** `ESP32` `LoRa` `GPS`
 
-🔗 **[Repository](https://github.com/Swaban-Rahman/REPO_NAME)**
+🔗 **[Repository](https://github.com/Fahim-Hsn/Rescue-Wave)**
 
 <br/>
 
 ## 📊 GITHUB STATISTICS
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Swaban-Rahman&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swaban-Rahman&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Swaban-Rahman&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Stats"
+    width="49%"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Swaban-Rahman&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    width="49%"
+  />
 </p>
-
 <br/>
 
 ## 🔥 GITHUB STREAK
